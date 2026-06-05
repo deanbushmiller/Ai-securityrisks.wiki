@@ -14,3 +14,14 @@
 [Command and Control](https://atlas.mitre.org/tactics/AML.TA0014) (For agentic systems)  Direct ongoing behavior of compromised AI agents\
 [Exfiltration](https://atlas.mitre.org/tactics/AML.TA0010) Steal data out — through the inference API, side channels, or stolen artifacts\
 [Impact](https://atlas.mitre.org/tactics/AML.TA0011) The end goal — integrity erosion, IP theft, denial of service, fraud, harm
+
+## How to use this reference
+
+When mapping a known AI incident to the matrix:
+
+1. Read the incident summary and walk through the adversary's actions in approximate chronological order.
+2. For each action, pick the closest tactic above.
+3. Drill into [techniques](https://atlas.mitre.org/techniques) under that tactic to find the specific `AML.TXXXX` ID.
+4. Capture the end state under Impact — that's the answer to "what did they actually get".
+
+The same matrix is used in reverse for defensive coverage analysis. Walk the tactics, list current controls under each, and the gaps are where the next investment goes.
