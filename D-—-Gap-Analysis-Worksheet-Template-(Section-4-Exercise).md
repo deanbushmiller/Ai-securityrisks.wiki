@@ -4,7 +4,7 @@ Template for the Section 4 gap analysis exercise. Learners apply this worksheet 
 
 ## Worksheet
 
-| ATLAS Technique (ID + name) | Likelihood (1–5) | Impact (1–5) | Current coverage (None/Partial/Full) | Risk score | Recommended mitigation(s) (`AML.M` IDs) | Notes |
+| ATLAS Technique (ID + name) | Likelihood (least 1–5) | Impact (1–5 most) | Current coverage (None/Partial/Full) | Risk score | Recommended mitigation(s) (`AML.M` IDs) | Notes |
 |---|---|---|---|---|---|---|
 | [AML.T0051](https://atlas.mitre.org/mitigations/AML.M0051) LLM Prompt Injection — direct | | | | | | |
 | [AML.T0051](https://atlas.mitre.org/mitigations/AML.M0051) LLM Prompt Injection — indirect (via summarized email) | | | | | | |
