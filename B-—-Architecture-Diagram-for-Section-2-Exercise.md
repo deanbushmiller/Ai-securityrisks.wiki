@@ -1,5 +1,5 @@
 Diagram
-<img width="2816" height="1536" alt="Atlas-diagram" src="https://github.com/user-attachments/assets/0de295db-f1c5-444b-9819-90d378cd9af2" />
+<img width="1000" height="750" alt="Atlas-diagram" src="https://github.com/user-attachments/assets/0de295db-f1c5-444b-9819-90d378cd9af2" />
 
 
 # Architecture (ACME Customer Service Chatbot)
