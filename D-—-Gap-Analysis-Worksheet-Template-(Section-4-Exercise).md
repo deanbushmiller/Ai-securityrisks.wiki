@@ -38,15 +38,15 @@ The mitigations most commonly cited in the answer key for this deployment, with 
 
 | ID | Mitigation | Most relevant against |
 |---|---|---|
-| `[AML.M0000](https://atlas.mitre.org/mitigations/AML.M0000)` | Limit Public Release of Information | Reconnaissance |
-| `[AML.M0001](https://atlas.mitre.org/mitigations/AML.M0001)` | Limit Model Artifact Release | Reconnaissance, Resource Development |
-| `[AML.M0002](https://atlas.mitre.org/mitigations/AML.M0002)` | Passive Output Obfuscation | Model extraction, membership inference |
-| `[AML.M0004](https://atlas.mitre.org/mitigations/AML.M0004)` | Restrict Number of AI Model Queries | Extraction, evasion development |
-| `[AML.M0005](https://atlas.mitre.org/mitigations/AML.M0005)` | AI Model Access Control | Many — foundational control |
-| `[AML.M0015](https://atlas.mitre.org/mitigations/AML.M0015)` | Adversarial Input Detection | Evasion, jailbreak, resource-exhaustion |
-| `[AML.M0020](https://atlas.mitre.org/mitigations/AML.M0020)` | AI Guardrails | Prompt injection, harmful output |
-| `[AML.M0024](https://atlas.mitre.org/mitigations/AML.M0024)` | AI Telemetry | All — detection and post-incident investigation |
-| `[AML.M0026](https://atlas.mitre.org/mitigations/AML.M0026)` | Principle of Least Privilege | Agentic tool abuse |
+| [AML.M0000](https://atlas.mitre.org/mitigations/AML.M0000) | Limit Public Release of Information | Reconnaissance |
+| [AML.M0001](https://atlas.mitre.org/mitigations/AML.M0001) | Limit Model Artifact Release | Reconnaissance, Resource Development |
+| [AML.M0002](https://atlas.mitre.org/mitigations/AML.M0002) | Passive Output Obfuscation | Model extraction, membership inference |
+| [AML.M0004](https://atlas.mitre.org/mitigations/AML.M0004) | Restrict Number of AI Model Queries | Extraction, evasion development |
+| [AML.M0005](https://atlas.mitre.org/mitigations/AML.M0005) | AI Model Access Control | Many — foundational control |
+| [AML.M0015](https://atlas.mitre.org/mitigations/AML.M0015) | Adversarial Input Detection | Evasion, jailbreak, resource-exhaustion |
+| [AML.M0020](https://atlas.mitre.org/mitigations/AML.M0020) | AI Guardrails | Prompt injection, harmful output |
+| [AML.M0024](https://atlas.mitre.org/mitigations/AML.M0024) | AI Telemetry | All — detection and post-incident investigation |
+| [AML.M0026](https://atlas.mitre.org/mitigations/AML.M0026) | Principle of Least Privilege | Agentic tool abuse |
 
 For the complete and current list, see [atlas.mitre.org/mitigations](https://atlas.mitre.org/mitigations).
 
