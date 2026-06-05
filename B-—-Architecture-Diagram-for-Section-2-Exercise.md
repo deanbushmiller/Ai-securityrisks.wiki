@@ -3,10 +3,7 @@ Diagram
 
 # Architecture (ACME Customer Service Chatbot)
 
-A fictional but realistic architecture used for the Section 2 exercise: *"identify the adversarial vulnerabilities in this AI system."* Learners annotate the components below with the ATLAS tactics and techniques they would expect adversaries to use against each.
-
-A clean visual version (boxes and arrows) is recommended as a slide; this page captures the textual description used as the handout.
-
+Architecture used for the Section 2 exercise: *"identify the adversarial vulnerabilities in this AI system."* Annotate the components with the ATLAS tactics and techniques they would expect adversaries to use against each.
 ## System overview
 
 ACME deploys a chatbot at `acme.example.com` for customer support. The system retrieves from a vector database, calls a third-party search API, has two tools wired in, runs on a fine-tuned open-source model, and loops conversation logs back into quarterly retraining.
