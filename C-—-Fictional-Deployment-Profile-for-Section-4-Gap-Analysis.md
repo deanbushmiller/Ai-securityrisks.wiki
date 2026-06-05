@@ -37,7 +37,7 @@ The architecture is unchanged — same components, same data flow. What's added 
 
 ## How to use this page
 
-In Section 4, learners gap-analyze this system using [[D  - Gap Analysis Worksheet]]. For each ATLAS technique on the worksheet, the posture above determines whether coverage is **None**, **Partial**, or **Full**.
+In Section 4, learners gap-analyze this system using [[D — Gap Analysis Worksheet Template (Section 4 Exercise)]]. For each ATLAS technique on the worksheet, the posture above determines whether coverage is **None**, **Partial**, or **Full**.
 
 The exercise deliberately leaves obvious gaps. Among them:
 
