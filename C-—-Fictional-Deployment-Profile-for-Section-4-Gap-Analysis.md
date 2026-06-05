@@ -2,7 +2,7 @@
 
 # Fictional Deployment Profile
 
-Extends the architecture from [[B - Sample Architecture]] with the operational security context needed for the Section 4 gap analysis exercise.
+Extends the architecture from [[B — Architecture Diagram for Section 2 Exercise]] with the operational security context needed for the Section 4 gap analysis exercise.
 
 The architecture is unchanged — same components, same data flow. What's added here is ACME's current security posture, which determines the *coverage* score in the gap analysis worksheet.
 
