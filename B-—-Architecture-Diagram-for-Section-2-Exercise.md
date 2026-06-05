@@ -49,6 +49,6 @@ Once a quarter, the team selects a subset of conversation logs flagged as "high 
 
 Annotate the architecture with vulnerabilities. For each one identified:
 
-- Which component is exposed.
-- Which ATLAS tactic an adversary would land it under.
-- One specific technique ID (`AML.TXXXX`) where possible.
+- Which component is exposed?
+- Which ATLAS tactic an adversary would land it under?
+- List 1 specific technique ID (`AML.TXXXX`) where possible.
