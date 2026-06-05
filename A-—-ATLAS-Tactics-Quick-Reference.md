@@ -1,4 +1,4 @@
-Tactic- What the adversary is trying to do\
+Tactic - What the adversary is trying to do\
 [Reconnaissance](https://atlas.mitre.org/tactics/AML.TA0002)  Gather information about the AI system, its data, its architecture\
 [Resource Development](https://atlas.mitre.org/tactics/AML.TA0003) Build or acquire the tools, infrastructure, datasets, or proxy models needed\
 [Initial Access](https://atlas.mitre.org/tactics/AML.TA0004) Gain a foothold — via supply chain, prompt injection, exploit, or valid account\
