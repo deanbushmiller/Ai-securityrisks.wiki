@@ -1,5 +1,5 @@
 Diagram
-# Appendix B — Sample AI Architecture (ACME Customer Service Chatbot)
+# Architecture (ACME Customer Service Chatbot)
 
 A fictional but realistic architecture used for the Section 2 exercise: *"identify the adversarial vulnerabilities in this AI system."* Learners annotate the components below with the ATLAS tactics and techniques they would expect adversaries to use against each.
 
@@ -43,9 +43,9 @@ The LLM is a fine-tuned variant of a base model that was downloaded from a publi
 
 Once a quarter, the team selects a subset of conversation logs flagged as "high quality" by users (thumbs-up button) and uses them to re-fine-tune the model.
 
-## How learners use this page
+## How to use this page
 
-The Section 2 exercise asks learners to annotate the architecture with vulnerabilities. For each one identified, they note:
+Annotate the architecture with vulnerabilities. For each one identified:
 
 - Which component is exposed.
 - Which ATLAS tactic an adversary would land it under.
