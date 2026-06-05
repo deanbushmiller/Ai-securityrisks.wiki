@@ -53,5 +53,5 @@ For the complete and current list, see [atlas.mitre.org/mitigations](https://atl
 ## See also
 
 - [[A — ATLAS Tactics Quick Reference]] — the tactics the techniques on this worksheet roll up to
-- [[C - Deployment Profile]] — the deployment this worksheet is applied to
+- [[C — Fictional Deployment Profile for Section 4 Gap Analysis]] — the deployment this worksheet is applied to
 - [MITRE ATLAS Navigator](https://atlas.mitre.org) — useful for visualizing the coverage layer once the worksheet is complete
