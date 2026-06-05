@@ -1,4 +1,7 @@
 Diagram
+<img width="2816" height="1536" alt="Atlas-diagram" src="https://github.com/user-attachments/assets/0de295db-f1c5-444b-9819-90d378cd9af2" />
+
+
 # Architecture (ACME Customer Service Chatbot)
 
 A fictional but realistic architecture used for the Section 2 exercise: *"identify the adversarial vulnerabilities in this AI system."* Learners annotate the components below with the ATLAS tactics and techniques they would expect adversaries to use against each.
