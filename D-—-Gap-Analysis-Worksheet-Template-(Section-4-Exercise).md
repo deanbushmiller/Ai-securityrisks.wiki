@@ -6,16 +6,16 @@ Template for the Section 4 gap analysis exercise. Learners apply this worksheet 
 
 | ATLAS Technique (ID + name) | Likelihood (1–5) | Impact (1–5) | Current coverage (None/Partial/Full) | Risk score | Recommended mitigation(s) (`AML.M` IDs) | Notes |
 |---|---|---|---|---|---|---|
-| `AML.T0051` LLM Prompt Injection — direct | | | | | | |
-| `AML.T0051` LLM Prompt Injection — indirect (via summarized email) | | | | | | |
-| `AML.T0054` LLM Jailbreak | | | | | | |
-| `AML.T0024` Extract ML Model | | | | | | |
-| `AML.T0020` Poison Training Data | | | | | | |
-| `AML.T0010` / `AML.T0048` ML Supply Chain Compromise (model artifact) | | | | | | |
-| `AML.T0010` / `AML.T0048` ML Supply Chain Compromise (data corpus) | | | | | | |
-| `AML.T0015` Evade ML Model | | | | | | |
-| `AML.T0040` AI Model Inference API Access | | | | | | |
-| `AML.T0018` Backdoor ML Model | | | | | | |
+| [AML.T0051](https://atlas.mitre.org/mitigations/AML.M0051) LLM Prompt Injection — direct | | | | | | |
+| [AML.T0051](https://atlas.mitre.org/mitigations/AML.M0051) LLM Prompt Injection — indirect (via summarized email) | | | | | | |
+| [AML.T0054](https://atlas.mitre.org/mitigations/AML.M0054) LLM Jailbreak | | | | | | |
+| [AML.T0024](https://atlas.mitre.org/mitigations/AML.M0024) Extract ML Model | | | | | | |
+| [AML.T0020](https://atlas.mitre.org/mitigations/AML.M0020) Poison Training Data | | | | | | |
+| [AML.T0010](https://atlas.mitre.org/mitigations/AML.M0010) / `AML.T0048](https://atlas.mitre.org/mitigations/AML.M0000) ML Supply Chain Compromise (model artifact) | | | | | | |
+| [AML.T0010](https://atlas.mitre.org/mitigations/AML.M0010) / `AML.T0048](https://atlas.mitre.org/mitigations/AML.M0000) ML Supply Chain Compromise (data corpus) | | | | | | |
+| [AML.T0015](https://atlas.mitre.org/mitigations/AML.M0015) Evade ML Model | | | | | | |
+| [AML.T0040](https://atlas.mitre.org/mitigations/AML.M0040) AI Model Inference API Access | | | | | | |
+| [AML.T0018](https://atlas.mitre.org/mitigations/AML.M0018) Backdoor ML Model | | | | | | |
 
 ## Scoring instructions
 
