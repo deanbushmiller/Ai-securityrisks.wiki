@@ -22,7 +22,7 @@ Template for the Section 4 gap analysis exercise. Learners apply this worksheet 
 For each technique row:
 
 1. **Likelihood (1–5).** How likely is an adversary to attempt this against this system, given its exposure and value? 5 = near-certain attempt in the next 12 months; 1 = theoretical.
-2. **Impact (1–5).** If the attack succeeded, what is the business harm? 5 = existential; 1 = nuisance.
+2. **Impact (1–5).** If the attack succeeded, what is the business harm? 5 = mission failure; 1 = nuisance.
 3. **Current coverage.** Read [[C — Fictional Deployment Profile for Section 4 Gap Analysis]] and judge whether the team has **None**, **Partial**, or **Full** coverage of this technique today.
 4. **Risk score.** Multiply Likelihood × Impact for a raw score (1–25). Reduce by 50% for Partial coverage, by 80% for Full coverage. The result is the adjusted risk.
 5. **Recommended mitigations.** Look up the technique on [atlas.mitre.org/techniques](https://atlas.mitre.org/techniques), follow through to the listed mitigations, and capture the relevant `AML.M` IDs. Where ATLAS lists more than one, pick the highest-leverage option for this specific deployment.
