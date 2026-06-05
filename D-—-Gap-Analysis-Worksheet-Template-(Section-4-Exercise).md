@@ -1,6 +1,6 @@
 # Appendix D — Gap Analysis Worksheet
 
-Template for the Section 4 gap analysis exercise. Learners apply this worksheet against the deployment described in [[Appendix C Deployment Profile]].
+Template for the Section 4 gap analysis exercise. Learners apply this worksheet against the deployment described in [[C — Fictional Deployment Profile for Section 4 Gap Analysis]].
 
 ## Worksheet
 
