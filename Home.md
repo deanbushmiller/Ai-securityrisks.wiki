@@ -1,4 +1,4 @@
-These are all of the manual pages to do the exercises if you do not have access to an Ai.\
+We will use DVLLM in class.\
 The in class mindmap will have prompts that you can copy into your LLM chat bot.\
 LAB Screen layout
 Discussion setup
