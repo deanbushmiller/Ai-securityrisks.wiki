@@ -12,6 +12,6 @@
 | LAB 9 — Overreliance | Section 4 | AML.M0021 | AML.M0022 | AML.CS0032 Phishing Detection |
 
 ## Possible Labs
-> These require various forms of local and remote model capability as well as some subscriptions.
+> These require various forms of local and remote model capability as well as some subscriptions.\
 > They have not been vetted.
 [Vulnerable LLM Applications](https://github-wiki-see.page/m/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Vulnerable-LLM-Applications)
