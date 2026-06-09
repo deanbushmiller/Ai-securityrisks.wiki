@@ -25,3 +25,14 @@ When mapping a known AI incident to the matrix:
 4. Capture the end state under Impact — that's the answer to "what did they actually get".
 
 The same matrix is used in reverse for defensive coverage analysis. Walk the tactics, list current controls under each, and the gaps are where the next investment goes.
+
+## Section 2 Assignment
+### Just read your case study based upon your team
+
+> 1 [Clearview Ai Compromise](https://atlas.mitre.org/studies/AML.CS0006)\
+> 2 [AI ClickFix](https://atlas.mitre.org/studies/AML.CS0055)\
+> 3 [ChatGPT Plugin Privacy Leak](https://atlas.mitre.org/studies/AML.CS0021)\
+> 4 [PoisonGPT](https://atlas.mitre.org/studies/AML.CS0019)\
+> 5 [Tay Poisoning](https://atlas.mitre.org/studies/AML.CS0009)\
+
+> Extra Advanced [Grok Morse Code Crypto Heist](https://neuraltrust.ai/blog/grok-morse-code)
