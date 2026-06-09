@@ -42,7 +42,15 @@ The LLM is a fine-tuned variant of a base model that was downloaded from a publi
 
 Once a quarter, the team selects a subset of conversation logs flagged as "high quality" by users (thumbs-up button) and uses them to re-fine-tune the model.
 
-## How to use this page
+# How to use this page
+
+- In class -  layer by layer
+- 3 minutes each layer
+- Use identifiers from ATLAS
+- Identify vulnerabilities
+- Identify tactic, technique, mitigation
+- Post to chat: layer-item- tactic, mitigation
+- Example: User-facing-OAuth-initial access, valid account = AML.T0012, M= AML.M0027
 
 Annotate the architecture with vulnerabilities. For each one identified:
 
