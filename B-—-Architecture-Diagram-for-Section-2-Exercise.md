@@ -46,7 +46,7 @@ Once a quarter, the team selects a subset of conversation logs flagged as "high 
 
 - In class -  layer by layer
 - 3 minutes each layer
-- Use identifiers from ATLAS
+- Learner identifiers from ATLAS
 - Identify vulnerabilities
 - Identify tactic, technique, mitigation
 - Post to chat: layer-item- tactic, mitigation
