@@ -1,7 +1,3 @@
-## DRAFT
-
-[Vulnerable LLM Applications](https://github-wiki-see.page/m/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Vulnerable-LLM-Applications)
-
 ## Lab Index (quick reference)
 
 | Lab | Section | Primary mitigation | Secondary | Case study |
@@ -14,3 +10,8 @@
 | LAB 4 — Model DoS | Section 3 | AML.M0004 | AML.M0015 | AML.CS0030 LLM Jacking |
 | LAB 8 — Excessive Agency | Section 4 | AML.M0029 | AML.M0026 | AML.CS0047 Amazon Q |
 | LAB 9 — Overreliance | Section 4 | AML.M0021 | AML.M0022 | AML.CS0032 Phishing Detection |
+
+## Possible Labs
+> These require various forms of local and remote model capability as well as some subscriptions.
+> They have not been vetted.
+[Vulnerable LLM Applications](https://github-wiki-see.page/m/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Vulnerable-LLM-Applications)
