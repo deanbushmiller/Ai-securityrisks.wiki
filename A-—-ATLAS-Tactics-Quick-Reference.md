@@ -33,6 +33,6 @@ The same matrix is used in reverse for defensive coverage analysis. Walk the tac
 > 2 [AI ClickFix](https://atlas.mitre.org/studies/AML.CS0055)\
 > 3 [ChatGPT Plugin Privacy Leak](https://atlas.mitre.org/studies/AML.CS0021)\
 > 4 [PoisonGPT](https://atlas.mitre.org/studies/AML.CS0019)\
-> 5 [Tay Poisoning](https://atlas.mitre.org/studies/AML.CS0009)\
+> 5 [Tay Poisoning](https://atlas.mitre.org/studies/AML.CS0009)
 
 > Extra Advanced [Grok Morse Code Crypto Heist](https://neuraltrust.ai/blog/grok-morse-code)
