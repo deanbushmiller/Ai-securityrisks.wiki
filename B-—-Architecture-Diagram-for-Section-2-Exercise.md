@@ -44,16 +44,11 @@ Once a quarter, the team selects a subset of conversation logs flagged as "high 
 
 # How to use this page
 
-- In class -  layer by layer
-- 3 minutes each layer
-- Learner identifiers from ATLAS
-- Identify vulnerabilities
-- Identify tactic, technique, mitigation
-- Post to chat: layer-item- tactic, mitigation
-- Example: User-facing-OAuth-initial access, valid account = AML.T0012, M= AML.M0027
-
-Annotate the architecture with vulnerabilities. For each one identified:
-
+- In class -  layer by layer (as directed in chat)
+- From ATLAS
 - Which component is exposed?
-- Which ATLAS tactic an adversary would land it under?
-- List 1 specific technique ID (`AML.TXXXX`) where possible.
+- Which ATLAS tactic is best used?
+- List 1 technique ID (`AML.TXXXX`) where possible.
+- Post to chat: layer-item-tactic
+- Example: User-facing-OAuth-initial access, valid account = AML.**T**0012
+
