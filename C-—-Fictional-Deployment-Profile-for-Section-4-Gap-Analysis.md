@@ -1,4 +1,4 @@
-## Same architecture from B\
+## Same architecture from B
 
 # Fictional Deployment Profile
 
